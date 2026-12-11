@@ -1,4 +1,4 @@
-// Hamsa C
+
 import java.util.Scanner;
 
 public class evenodd {

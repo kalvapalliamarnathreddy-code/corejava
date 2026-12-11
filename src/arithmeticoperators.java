@@ -14,6 +14,5 @@ public class arithmeticoperators {
         System.out.println("Modulus is : "+(a%b));
         System.out.println("Increment is : "+(a++));
         System.out.println("Decrement is : "+(a--));
-
     }
 }
